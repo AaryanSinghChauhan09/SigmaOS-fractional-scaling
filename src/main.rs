@@ -1,3 +1,4 @@
+#![forbid(unsafe_code)]
 fn main() {
     let mons = fractional_scaling::live_monitors();
     for m in &mons {

@@ -1,3 +1,4 @@
+#![forbid(unsafe_code)]
 //! SigmaOS-fractional-scaling — display scale-factor analysis.
 //!
 //! Computes physical DPI from xrandr mode geometry, detects
