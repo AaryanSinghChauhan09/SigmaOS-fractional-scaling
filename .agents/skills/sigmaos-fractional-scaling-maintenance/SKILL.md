@@ -1,6 +1,6 @@
 ---
 name: sigmaos-fractional-scaling-maintenance
-description: Maintain SigmaOS-fractional-scaling (system): fractional scaling
+description: "Maintain SigmaOS-fractional-scaling (system): fractional scaling"
 ---
 
 # SigmaOS-fractional-scaling Maintenance & Parity Skill
