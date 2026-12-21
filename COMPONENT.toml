@@ -7,7 +7,7 @@ description = "fractional scaling"
 upstream = []
 
 [contract]
-provides = ["component"]
+provides = ["sigmaos-fractional-scaling"]
 depends_on = []
 
 [maturity]
