@@ -4,7 +4,7 @@ fractional scaling
 
 ## Component contract
 
-- **Provides:** component
+- **Provides:** `sigmaos-fractional-scaling`
 - **Maturity:** Implemented
 - **Language:** rust
 
