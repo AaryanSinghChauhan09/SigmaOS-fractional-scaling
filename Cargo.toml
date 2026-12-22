@@ -3,7 +3,7 @@ name = "SigmaOS-fractional-scaling"
 version = "0.1.0"
 edition = "2021"
 license = "GPL-3.0-or-later"
-description = "SigmaOS fractional-scaling component - desktop"
+description = "fractional scaling"
 
 [lib]
 name = "fractional_scaling"
